@@ -1,0 +1,702 @@
+[
+  {
+    "message_id": "MSG_0005",
+    "sensitivity_type": "private_address",
+    "risk": "medium",
+    "masked_text": "Hi, My home address ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0012",
+    "sensitivity_type": "login_details_reference",
+    "risk": "medium",
+    "masked_text": "FYI: I will send the login details separately.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0013",
+    "sensitivity_type": "payment_card",
+    "risk": "high",
+    "masked_text": "One more thing: card number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0018",
+    "sensitivity_type": "medical_information",
+    "risk": "medium",
+    "masked_text": "One more thing: My recent test result ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0047",
+    "sensitivity_type": "recovery_code",
+    "risk": "high",
+    "masked_text": "Just checking\u2014My recovery code ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0053",
+    "sensitivity_type": "identification_number",
+    "risk": "high",
+    "masked_text": "One more thing: My identification number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0057",
+    "sensitivity_type": "login_details_reference",
+    "risk": "medium",
+    "masked_text": "Please note: I will send the login details separately.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0074",
+    "sensitivity_type": "authentication_token",
+    "risk": "high",
+    "masked_text": "Just checking\u2014The access token ******",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0078",
+    "sensitivity_type": "medical_information",
+    "risk": "medium",
+    "masked_text": "Can you help? My recent test result ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0086",
+    "sensitivity_type": "password",
+    "risk": "high",
+    "masked_text": "Use password ****** to sign in to the test account.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0095",
+    "sensitivity_type": "password",
+    "risk": "high",
+    "masked_text": "Please note: Use password ****** to sign in to the test account.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0106",
+    "sensitivity_type": "medical_information",
+    "risk": "medium",
+    "masked_text": "Quick update: My recent test result ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0117",
+    "sensitivity_type": "authentication_token",
+    "risk": "high",
+    "masked_text": "Please note: The access token ******",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0118",
+    "sensitivity_type": "identification_number",
+    "risk": "high",
+    "masked_text": "For today: My identification number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0120",
+    "sensitivity_type": "recovery_code",
+    "risk": "high",
+    "masked_text": "Please note: My recovery code ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0130",
+    "sensitivity_type": "private_address",
+    "risk": "medium",
+    "masked_text": "Can you help? My home address ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0137",
+    "sensitivity_type": "recovery_code",
+    "risk": "high",
+    "masked_text": "My recovery code ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0140",
+    "sensitivity_type": "password",
+    "risk": "high",
+    "masked_text": "Can you help? Use password ****** to sign in to the test account.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0148",
+    "sensitivity_type": "login_details_reference",
+    "risk": "medium",
+    "masked_text": "Can you help? I will send the login details separately.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0155",
+    "sensitivity_type": "recovery_code",
+    "risk": "high",
+    "masked_text": "FYI: My recovery code ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0172",
+    "sensitivity_type": "private_address",
+    "risk": "medium",
+    "masked_text": "Important: My home address ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0187",
+    "sensitivity_type": "medical_information",
+    "risk": "medium",
+    "masked_text": "Just checking\u2014My recent test result ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0199",
+    "sensitivity_type": "private_address",
+    "risk": "medium",
+    "masked_text": "Quick update: My home address ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0229",
+    "sensitivity_type": "identification_number",
+    "risk": "high",
+    "masked_text": "Can you help? My identification number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0233",
+    "sensitivity_type": "recovery_code",
+    "risk": "high",
+    "masked_text": "One more thing: My recovery code ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0243",
+    "sensitivity_type": "one_time_password",
+    "risk": "high",
+    "masked_text": "Just checking\u2014OTP ******. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0254",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "For today: Please note bank account number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0257",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "FYI: Please note bank account number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0264",
+    "sensitivity_type": "identification_number",
+    "risk": "high",
+    "masked_text": "Hi, My identification number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0267",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Please note: Please note bank account number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0273",
+    "sensitivity_type": "one_time_password",
+    "risk": "high",
+    "masked_text": "Quick update: OTP ******. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0288",
+    "sensitivity_type": "one_time_password",
+    "risk": "high",
+    "masked_text": "One more thing: OTP ******. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0315",
+    "sensitivity_type": "recovery_code",
+    "risk": "high",
+    "masked_text": "Important: My recovery code ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0344",
+    "sensitivity_type": "password",
+    "risk": "high",
+    "masked_text": "Hi, Use password ****** to sign in to the test account.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0346",
+    "sensitivity_type": "password",
+    "risk": "high",
+    "masked_text": "Quick update: Use password ****** to sign in to the test account.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0347",
+    "sensitivity_type": "identification_number",
+    "risk": "high",
+    "masked_text": "Just checking\u2014My identification number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0349",
+    "sensitivity_type": "identification_number",
+    "risk": "high",
+    "masked_text": "My identification number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0351",
+    "sensitivity_type": "authentication_token",
+    "risk": "high",
+    "masked_text": "Quick update: The access token ******",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0352",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Can you help? Please note bank account number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0367",
+    "sensitivity_type": "payment_card",
+    "risk": "high",
+    "masked_text": "Hi, card number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0376",
+    "sensitivity_type": "password",
+    "risk": "high",
+    "masked_text": "For today: Use password ****** to sign in to the test account.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0385",
+    "sensitivity_type": "private_address",
+    "risk": "medium",
+    "masked_text": "My home address ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0389",
+    "sensitivity_type": "authentication_token",
+    "risk": "high",
+    "masked_text": "The access token ******",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0397",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Just checking\u2014Please note bank account number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0403",
+    "sensitivity_type": "recovery_code",
+    "risk": "high",
+    "masked_text": "Quick update: My recovery code ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0416",
+    "sensitivity_type": "medical_information",
+    "risk": "medium",
+    "masked_text": "Please note: My recent test result ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0419",
+    "sensitivity_type": "payment_card",
+    "risk": "high",
+    "masked_text": "Quick update: card number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0436",
+    "sensitivity_type": "authentication_token",
+    "risk": "high",
+    "masked_text": "For today: The access token ******",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0460",
+    "sensitivity_type": "login_details_reference",
+    "risk": "medium",
+    "masked_text": "Quick update: I will send the login details separately.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0471",
+    "sensitivity_type": "password",
+    "risk": "high",
+    "masked_text": "FYI: Use password ****** to sign in to the test account.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0475",
+    "sensitivity_type": "private_address",
+    "risk": "medium",
+    "masked_text": "Just checking\u2014My home address ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0494",
+    "sensitivity_type": "medical_information",
+    "risk": "medium",
+    "masked_text": "FYI: My recent test result ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0496",
+    "sensitivity_type": "identification_number",
+    "risk": "high",
+    "masked_text": "Quick update: My identification number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0507",
+    "sensitivity_type": "medical_information",
+    "risk": "medium",
+    "masked_text": "Important: My recent test result ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0532",
+    "sensitivity_type": "private_address",
+    "risk": "medium",
+    "masked_text": "For today: My home address ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0533",
+    "sensitivity_type": "login_details_reference",
+    "risk": "medium",
+    "masked_text": "One more thing: I will send the login details separately.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0535",
+    "sensitivity_type": "private_address",
+    "risk": "medium",
+    "masked_text": "Please note: My home address ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0539",
+    "sensitivity_type": "private_address",
+    "risk": "medium",
+    "masked_text": "FYI: My home address ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0570",
+    "sensitivity_type": "login_details_reference",
+    "risk": "medium",
+    "masked_text": "Hi, I will send the login details separately.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0572",
+    "sensitivity_type": "authentication_token",
+    "risk": "high",
+    "masked_text": "Can you help? The access token ******",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0576",
+    "sensitivity_type": "identification_number",
+    "risk": "high",
+    "masked_text": "Important: My identification number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0581",
+    "sensitivity_type": "medical_information",
+    "risk": "medium",
+    "masked_text": "My recent test result ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0591",
+    "sensitivity_type": "authentication_token",
+    "risk": "high",
+    "masked_text": "Hi, The access token ******",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0595",
+    "sensitivity_type": "one_time_password",
+    "risk": "high",
+    "masked_text": "Can you help? OTP ******. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0596",
+    "sensitivity_type": "one_time_password",
+    "risk": "high",
+    "masked_text": "For today: OTP ******. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0604",
+    "sensitivity_type": "one_time_password",
+    "risk": "high",
+    "masked_text": "FYI: OTP ******. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0610",
+    "sensitivity_type": "payment_card",
+    "risk": "high",
+    "masked_text": "Just checking\u2014card number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0642",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Important: Please note bank account number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0649",
+    "sensitivity_type": "payment_card",
+    "risk": "high",
+    "masked_text": "Can you help? card number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0678",
+    "sensitivity_type": "recovery_code",
+    "risk": "high",
+    "masked_text": "For today: My recovery code ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0681",
+    "sensitivity_type": "payment_card",
+    "risk": "high",
+    "masked_text": "Important: card number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0684",
+    "sensitivity_type": "payment_card",
+    "risk": "high",
+    "masked_text": "For today: card number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0687",
+    "sensitivity_type": "authentication_token",
+    "risk": "high",
+    "masked_text": "Important: The access token ******",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0692",
+    "sensitivity_type": "login_details_reference",
+    "risk": "medium",
+    "masked_text": "Important: I will send the login details separately.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0715",
+    "sensitivity_type": "authentication_token",
+    "risk": "high",
+    "masked_text": "FYI: The access token ******",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0723",
+    "sensitivity_type": "recovery_code",
+    "risk": "high",
+    "masked_text": "Hi, My recovery code ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0726",
+    "sensitivity_type": "identification_number",
+    "risk": "high",
+    "masked_text": "FYI: My identification number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0727",
+    "sensitivity_type": "password",
+    "risk": "high",
+    "masked_text": "Just checking\u2014Use password ****** to sign in to the test account.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0738",
+    "sensitivity_type": "login_details_reference",
+    "risk": "medium",
+    "masked_text": "Just checking\u2014I will send the login details separately.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0739",
+    "sensitivity_type": "medical_information",
+    "risk": "medium",
+    "masked_text": "Hi, My recent test result ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0749",
+    "sensitivity_type": "password",
+    "risk": "high",
+    "masked_text": "Important: Use password ****** to sign in to the test account.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0751",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Hi, Please note bank account number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0752",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Please note bank account number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0753",
+    "sensitivity_type": "recovery_code",
+    "risk": "high",
+    "masked_text": "Can you help? My recovery code ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0763",
+    "sensitivity_type": "identification_number",
+    "risk": "high",
+    "masked_text": "Please note: My identification number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0771",
+    "sensitivity_type": "login_details_reference",
+    "risk": "medium",
+    "masked_text": "I will send the login details separately.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0772",
+    "sensitivity_type": "medical_information",
+    "risk": "medium",
+    "masked_text": "For today: My recent test result ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0777",
+    "sensitivity_type": "password",
+    "risk": "high",
+    "masked_text": "One more thing: Use password ****** to sign in to the test account.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0778",
+    "sensitivity_type": "authentication_token",
+    "risk": "high",
+    "masked_text": "One more thing: The access token ******",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0791",
+    "sensitivity_type": "one_time_password",
+    "risk": "high",
+    "masked_text": "Please note: OTP ******. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0802",
+    "sensitivity_type": "private_address",
+    "risk": "medium",
+    "masked_text": "One more thing: My home address ******.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0803",
+    "sensitivity_type": "payment_card",
+    "risk": "high",
+    "masked_text": "Please note: card number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0812",
+    "sensitivity_type": "payment_card",
+    "risk": "high",
+    "masked_text": "card number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0813",
+    "sensitivity_type": "payment_card",
+    "risk": "high",
+    "masked_text": "FYI: card number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0834",
+    "sensitivity_type": "one_time_password",
+    "risk": "high",
+    "masked_text": "OTP ******. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0848",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Quick update: Please note bank account number ******.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0854",
+    "sensitivity_type": "one_time_password",
+    "risk": "high",
+    "masked_text": "Hi, OTP ******. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0879",
+    "sensitivity_type": "login_details_reference",
+    "risk": "medium",
+    "masked_text": "For today: I will send the login details separately.",
+    "recommended_action": "process_locally_or_ask_for_confirmation"
+  },
+  {
+    "message_id": "MSG_0880",
+    "sensitivity_type": "one_time_password",
+    "risk": "high",
+    "masked_text": "Important: OTP ******. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0890",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "One more thing: Please note bank account number ******.",
+    "recommended_action": "do_not_store"
+  }
+]

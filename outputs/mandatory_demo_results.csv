@@ -1,0 +1,16 @@
+message_id,timestamp,sender,safe_message,category,confidence,reason,risk,required_order
+MSG_0002,2026-09-01 08:37:00,Ishaan,Can you review the privacy checklist before 2026-09-09?,Action Required,0.93,"Contains an explicit requested action, deadline, or reminder.",,1
+MSG_0007,2026-09-01 11:42:00,Ananya,For today: Please reply to the client email by 2026-09-04.,Action Required,0.96,"Contains an explicit requested action, deadline, or reminder.",,2
+MSG_0001,2026-09-01 08:00:00,Meera,"For today: Calendar update: family dinner, 2026-09-19 at 10:00, the library.",Meeting or Event,0.98,"Contains a scheduled or proposed meeting/event, including cases where the time or date is unresolved.",,3
+MSG_0003,2026-09-01 09:14:00,Kabir,FYI: Reminder: mentor catch-up happens on 2026-09-16 at 11:00 in the city clinic.,Meeting or Event,0.98,"Contains a scheduled or proposed meeting/event, including cases where the time or date is unresolved.",,4
+MSG_0009,2026-09-01 12:56:00,Meera,"For my profile, my emergency contact is my brother.",Personal Information,0.88,"Contains personal profile, preference, or contact-related information.",,5
+MSG_0016,2026-09-01 17:15:00,Rohan,Just checking—Remember that i drink coffee without sugar.,Personal Information,0.88,"Contains personal profile, preference, or contact-related information.",,6
+MSG_0004,2026-09-01 09:51:00,Aarav,One more thing: The training material is on the portal.,General Information,0.79,"Provides information without a clear action, event, promotion, or sensitive-data request.",,7
+MSG_0006,2026-09-01 11:05:00,Meera,Important: The laptop battery is fully charged.,General Information,0.79,"Provides information without a clear action, event, promotion, or sensitive-data request.",,8
+MSG_0014,2026-09-01 16:01:00,Promotions,Can you help? Special festival discount on clothing. Use code SAVE17.,Promotional,0.92,"Contains an offer, discount, reward, subscription, or promotional code.",,9
+MSG_0015,2026-09-01 16:38:00,Promotions,Please note: Flash sale on laptops starts at 6 PM. Use code SAVE23.,Promotional,0.92,"Contains an offer, discount, reward, subscription, or promotional code.",,10
+MSG_0005,2026-09-01 10:28:00,Aarav,"Hi, My home address ******.",Sensitive Information,0.94,Detected private address pattern requiring privacy protection.,medium,11
+MSG_0013,2026-09-01 15:24:00,Meera,One more thing: card number ******.,Sensitive Information,0.94,Detected payment card pattern requiring privacy protection.,high,12
+MSG_0012,2026-09-01 14:47:00,Neha,FYI: I will send the login details separately.,Sensitive Information,0.94,Detected login details reference pattern requiring privacy protection.,medium,13
+MSG_0024,2026-09-01 22:11:00,Ananya,Just checking—I might prefer evening meetings now.,Personal Information,0.88,"Contains personal profile, preference, or contact-related information.",,14
+MSG_0037,2026-09-02 06:12:00,Meera,One more thing: The review could be Friday afternoon.,Meeting or Event,0.84,"Contains a scheduled or proposed meeting/event, including cases where the time or date is unresolved.",,15

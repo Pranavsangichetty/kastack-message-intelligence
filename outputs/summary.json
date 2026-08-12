@@ -1,0 +1,17 @@
+{
+  "message_count": 900,
+  "category_counts": {
+    "Action Required": 240,
+    "General Information": 220,
+    "Meeting or Event": 140,
+    "Promotional": 110,
+    "Sensitive Information": 100,
+    "Personal Information": 90
+  },
+  "task_count": 240,
+  "event_count": 140,
+  "sensitive_count": 100,
+  "mandatory_ids_found": 15,
+  "processing_order": "timestamp ascending, then message_id ascending",
+  "raw_message_values_in_sensitive_output": false
+}
